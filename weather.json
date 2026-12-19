@@ -1,7 +1,7 @@
 {
   "source": "中央氣象署鄉鎮未來一週預報",
   "sourceUrl": "https://opendata.cwa.gov.tw/dist/opendata-swagger.html",
-  "generatedAt": "2026-12-19T23:29:38+08:00",
+  "generatedAt": "2026-12-20T03:51:58+08:00",
   "matchedTownCount": 26,
   "forecasts": [
     {
@@ -125,7 +125,7 @@
       "tribe": "魯凱族",
       "county": "屏東縣",
       "town": "霧臺鄉",
-      "weather": "陰時多雲。降雨機率20%。溫度攝氏19至21度。稍有寒意至舒適。偏西風 風速<= 1級(每秒1公尺)。相對濕度91%。",
+      "weather": "陰時多雲。降雨機率20%。溫度攝氏19至21度。稍有寒意至舒適。西南風 風速<= 1級(每秒1公尺)。相對濕度91%。",
       "phenomenon": "陰時多雲",
       "minTemperature": "19",
       "maxTemperature": "21",
