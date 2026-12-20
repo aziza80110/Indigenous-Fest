@@ -1,7 +1,7 @@
 {
   "source": "中央氣象署鄉鎮未來一週預報",
   "sourceUrl": "https://opendata.cwa.gov.tw/dist/opendata-swagger.html",
-  "generatedAt": "2026-12-20T23:43:04+08:00",
+  "generatedAt": "2026-12-21T04:08:02+08:00",
   "matchedTownCount": 26,
   "forecasts": [
     {
@@ -216,7 +216,7 @@
       "tribe": "邵族",
       "county": "南投縣",
       "town": "魚池鄉",
-      "weather": "陰天。降雨機率10%。溫度攝氏13至14度。寒冷。偏西風 風速<= 1級(每秒1公尺)。相對濕度97%。",
+      "weather": "陰天。降雨機率10%。溫度攝氏13至14度。寒冷。東北風 風速<= 1級(每秒1公尺)。相對濕度97%。",
       "phenomenon": "陰天",
       "minTemperature": "13",
       "maxTemperature": "14",
@@ -320,7 +320,7 @@
       "tribe": "卡那卡那富族",
       "county": "高雄市",
       "town": "那瑪夏區",
-      "weather": "陰天。降雨機率10%。溫度攝氏14至15度。寒冷。偏西風 風速<= 1級(每秒1公尺)。相對濕度96%。",
+      "weather": "陰天。降雨機率10%。溫度攝氏14至15度。寒冷。東北風 風速<= 1級(每秒1公尺)。相對濕度96%。",
       "phenomenon": "陰天",
       "minTemperature": "14",
       "maxTemperature": "15",
