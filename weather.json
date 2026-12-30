@@ -1,7 +1,7 @@
 {
   "source": "中央氣象署鄉鎮未來一週預報",
   "sourceUrl": "https://opendata.cwa.gov.tw/dist/opendata-swagger.html",
-  "generatedAt": "2026-12-30T06:15:15+08:00",
+  "generatedAt": "2026-12-30T10:45:11+08:00",
   "matchedTownCount": 26,
   "forecasts": [
     {
@@ -177,7 +177,7 @@
       "tribe": "賽夏族",
       "county": "新竹縣",
       "town": "五峰鄉",
-      "weather": "多雲短暫雨。降雨機率80%。溫度攝氏16至22度。稍有寒意至舒適。偏西風 風速2級(每秒2公尺)。相對濕度92%。",
+      "weather": "多雲短暫雨。降雨機率80%。溫度攝氏16至22度。稍有寒意至舒適。偏南風 風速2級(每秒2公尺)。相對濕度92%。",
       "phenomenon": "多雲短暫雨",
       "minTemperature": "16",
       "maxTemperature": "22",
@@ -203,7 +203,7 @@
       "tribe": "雅美族（達悟族）",
       "county": "臺東縣",
       "town": "蘭嶼鄉",
-      "weather": "晴時多雲。降雨機率20%。溫度攝氏21至25度。舒適。偏西風 風速4級(每秒7公尺)。相對濕度93%。",
+      "weather": "晴時多雲。降雨機率20%。溫度攝氏21至25度。舒適。西南風 風速4級(每秒7公尺)。相對濕度93%。",
       "phenomenon": "晴時多雲",
       "minTemperature": "21",
       "maxTemperature": "25",
