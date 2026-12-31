@@ -1,7 +1,7 @@
 {
   "source": "中央氣象署鄉鎮未來一週預報",
   "sourceUrl": "https://opendata.cwa.gov.tw/dist/opendata-swagger.html",
-  "generatedAt": "2026-12-31T06:10:54+08:00",
+  "generatedAt": "2026-12-31T10:48:38+08:00",
   "matchedTownCount": 26,
   "forecasts": [
     {
@@ -203,7 +203,7 @@
       "tribe": "雅美族（達悟族）",
       "county": "臺東縣",
       "town": "蘭嶼鄉",
-      "weather": "晴時多雲。降雨機率10%。溫度攝氏21至24度。舒適。偏西風 風速5級(每秒10公尺)。相對濕度87%。",
+      "weather": "晴時多雲。降雨機率10%。溫度攝氏21至24度。舒適。偏北風 風速5級(每秒10公尺)。相對濕度87%。",
       "phenomenon": "晴時多雲",
       "minTemperature": "21",
       "maxTemperature": "24",
